@@ -1,0 +1,3 @@
+Folic acid– pteroylglutamic acid is responsible in the essential for the healthful boom of cells. These cells will maintain cells in the pores and pores  [Omegagro Hair](https://news4human.com/omegagro-dht-hair/) and skin, hair, and nails. Discuss the benefits of hair, specifically pteroylglutamic acid, rapid the branch of hair cells. It contributes to the herbal boom of hair, alimental the scalp and roots to enhance hair. 
+
+[https://news4human.com/omegagro-dht-hair/](https://news4human.com/omegagro-dht-hair/)
